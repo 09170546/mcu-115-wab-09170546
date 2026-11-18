@@ -96,6 +96,9 @@ body {
   margin: 0;
   padding: 0;
 }
+html {
+  scroll-behavior: smooth;
+}
 body {
   background-color: var(--background-color);
 } /*# sourceMappingURL=book.min.css.map */
