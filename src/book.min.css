@@ -177,7 +177,12 @@ div.home > div.text div.icons .icon {
   cursor: pointer;
 }
 div.home > div.image {
-  outline: solid 1px blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+div.home > div.image img {
+  width: 300px;
 }
 footer {
   border-top: 1px solid var(--border-color);
