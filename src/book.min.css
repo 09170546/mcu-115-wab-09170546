@@ -107,9 +107,12 @@ header nav .active::after {
 div.home {
   display: flex;
   justify-content: space-between;
+  gap: 2rem;
 }
 div.home > div {
-  width: 50%;
+  flex: 1 1 0%;
+  min-width: 0;
+  width: auto;
 }
 div.home > div.text {
   display: flex;
@@ -142,6 +145,7 @@ div.home > div.text strong {
 }
 div.home > div.text div.button {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.25rem;
 }
 div.home > div.text div.button button {
@@ -182,7 +186,9 @@ div.home > div.image {
   align-items: center;
 }
 div.home > div.image img {
-  width: 300px;
+  display: block;
+  width: min(100%, var(--home-image-width, 300px));
+  height: auto;
 }
 footer {
   border-top: 1px solid var(--border-color);
