@@ -1,7 +1,7 @@
 {
   "version": 3,
   "sources": [
-    "scss/_variable.scss",
+    "scss/main/_variable.scss",
     "scss/_color.scss",
     "scss/main/_main.scss",
     "scss/main/_header.scss",
